@@ -1,0 +1,12 @@
+{
+  "users": [
+    {
+      "id": "d7b199ca-216a-46f0-9850-8189d26d2e32",
+      "email": "test@example.com",
+      "passwordHash": "$2a$10$xAG4uInGe4JQfCE4YxWH.O5G426.aG9nFDzM28zNNLKtJCn9I59ui",
+      "displayName": "测试用户",
+      "createdAt": "2026-06-22T02:22:22.310Z",
+      "refreshToken": "654774bfc4b772900a32df9120fc041015330fbe2418d93325e7485cb28ec492"
+    }
+  ]
+}
